@@ -1,0 +1,5 @@
+model,average_precision,roc_auc,precision_at_0_5,recall_at_0_5,flagged
+Prevalence baseline,0.268057,0.500000,0.000000,0.000000,0
+Logistic regression,0.471409,0.703021,0.416562,0.629981,797
+Decision tree,0.417929,0.671284,0.368682,0.705882,1009
+Random forest,0.463289,0.691404,0.412172,0.565465,723
